@@ -9,5 +9,5 @@
 ## Dependencies
 - [Majrusz Library](https://github.com/Volkolyan/majruszlibrary-neo)
 
-## Where is Majrusz's Enchantments officially available?
+## Where is Majrusz's Enchantments Neo officially available?
 - [Modrinth Coming soon]
