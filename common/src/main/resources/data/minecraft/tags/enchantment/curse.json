@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "majruszsenchantments:breaking_curse",
+    "majruszsenchantments:corrosion_curse",
+    "majruszsenchantments:fatigue_curse",
+    "majruszsenchantments:incompatibility_curse",
+    "majruszsenchantments:slippery_curse"
+  ]
+}

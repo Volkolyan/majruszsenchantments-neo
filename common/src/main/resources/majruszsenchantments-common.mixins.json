@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.majruszsenchantments.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "MixinHorseArmorLayer"
+  ],
+  "mixins": [
+    "MixinHorseArmorItem",
+    "MixinItem",
+    "MixinShieldItem"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

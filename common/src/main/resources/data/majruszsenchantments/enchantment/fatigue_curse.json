@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.majruszsenchantments.fatigue_curse"
+  },
+  "supported_items": "#minecraft:enchantable/durability",
+  "weight": 2,
+  "max_level": 3,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 50,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "any"
+  ],
+  "exclusive_set": "#majruszsenchantments:exclusive_set/fatigue_curse"
+}

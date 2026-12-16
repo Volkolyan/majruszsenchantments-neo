@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "majruszsenchantments:death_wish",
+    "majruszsenchantments:dodge",
+    "majruszsenchantments:enlightenment",
+    "majruszsenchantments:fuse_cutter",
+    "majruszsenchantments:gold_fuelled",
+    "majruszsenchantments:harvester",
+    "majruszsenchantments:horse_protection",
+    "majruszsenchantments:horse_swiftness",
+    "majruszsenchantments:hunter",
+    "majruszsenchantments:immortality",
+    "majruszsenchantments:leech",
+    "majruszsenchantments:magic_protection",
+    "majruszsenchantments:misanthropy",
+    "majruszsenchantments:repulsion",
+    "majruszsenchantments:smelter",
+    "majruszsenchantments:telekinesis"
+  ]
+}

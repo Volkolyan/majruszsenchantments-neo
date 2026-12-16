@@ -1,0 +1,46 @@
+{
+  "description": {
+    "translate": "enchantment.majruszsenchantments.magic_protection"
+  },
+  "supported_items": "#minecraft:enchantable/armor",
+  "weight": 5,
+  "max_level": 4,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 11
+  },
+  "max_cost": {
+    "base": 12,
+    "per_level_above_first": 11
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "armor"
+  ],
+  "exclusive_set": "#majruszsenchantments:exclusive_set/magic_protection",
+  "effects": {
+    "minecraft:damage_protection": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 2.0,
+            "per_level_above_first": 2.0
+          }
+        },
+        "requirements": {
+          "condition": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "minecraft:is_magic",
+                "expected": true
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
