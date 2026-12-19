@@ -11,3 +11,4 @@
 
 ## Where is Majrusz's Enchantments Neo officially available?
 - [Modrinth Coming soon]
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/majruszs-accessories-neo)
